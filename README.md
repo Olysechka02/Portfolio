@@ -26,6 +26,8 @@
 2. [Сертификация по Метрике](https://github.com/Olysechka02/Portfolio/blob/main/Сертификаты/Сертификат%20по%20Метрике%20Костырина%20Олеся.pdf)
 3. [Курс по SQL](https://github.com/Olysechka02/Portfolio/blob/main/Сертификаты/certificate-learnDB.pdf)
 4. [Интенсив по A/B тестированию](https://github.com/Olysechka02/Portfolio/blob/main/Сертификаты/AB%20интенсив.pdf)
+5. [Интенсив ШАД «AI Analytics Week»](https://github.com/Olysechka02/Portfolio/blob/main/Сертификаты/Сертификат%20ШАД%20AI%20Analytics%20Week.pdf)
+6. [Повышение квалификации «Data-аналитик: Python и SQL в анализе данных», 144 часа](https://github.com/Olysechka02/Portfolio/blob/main/Сертификаты/Удостоверение%20Data-аналитик%20Python%20и%20SQL.pdf)
 
 ### Участие в хакатонах и других тематических мероприятиях:
 1. [Хакатон "AI for Finance Hack"](https://github.com/Olysechka02/Portfolio/blob/main/Сертификаты/Диплом%20AI%20for%20Finance%20Hack.pdf)
